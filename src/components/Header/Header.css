@@ -1,0 +1,58 @@
+.header{
+    height:53vw;
+    margin:20px auto;
+    background:url('/public/header_img.png') no-repeat;
+    background-size:contain ;
+    position: relative;
+}
+.header-contents{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1.5vw;
+    max-width: 50%;
+    bottom: 38%;
+    left: 5vw;
+    animation: identifier 5s;
+
+}
+.header-contents p{
+    color: white;
+    font-size: 2rem;
+}
+.header-contents h2{
+    color: white;
+    font-weight: 500;
+    font-size: max(4.5vw,22px)
+}
+.header-contents button{
+    padding:9px 18px;
+    font-size: 19px;
+    border-radius: 15px;
+    border: none;
+}
+.header-contents button:hover{
+    background-color: orange;
+    color: white;
+    transition: 1.5s;
+}
+
+@media (max-width:1050px){
+
+    .header-contents{
+        max-width: 45%;
+    }
+}
+
+@media (max-width:750px){
+    .header-contents{
+        max-width: 60%;
+     }
+    .header-contents p{
+        display: none;
+    }
+    .header-contents button{
+        padding: 2vw 4vw;
+    }
+}
